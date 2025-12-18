@@ -1,0 +1,87 @@
+# Arquivos de ambiente virtual (Python)
+# O ambiente virtual deve ser recriado localmente por cada desenvolvedor.
+# Nomes comuns para diretórios de ambiente virtual
+venv/
+env/
+.venv/
+.env/bin/
+.env/include/
+.env/lib/
+.env/pyvenv.cfg
+.Python/
+
+# Bytecode Python e arquivos de cache
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+
+# Arquivos de testes e cobertura
+.pytest_cache/
+.coverage
+.mypy_cache/
+htmlcov/
+.coverage.*
+
+# Arquivos de logs
+*.log
+*.log.*
+logs/
+.log
+
+# Arquivos de configurações locais (especialmente para Flask)
+# Contêm informações sensíveis como chaves de API, segredos de banco de dados, etc.
+# NUNCA commit arquivos .env ou de configuração que contenham dados sensíveis.
+.env
+.flaskenv
+instance/    # Pasta 'instance' do Flask para configs que não devem ir pro Git
+config.py    # Se você tem uma config.py que contém dados sensíveis, adicione aqui.
+settings.ini # Se você usa um arquivo de configurações ini.
+
+# Arquivos de bancos de dados locais (se estiver usando SQLite, por exemplo)
+# *.db
+# *.sqlite
+# *.sqlite3
+# /data/*.db # Se você tiver um diretório 'data' com arquivos de banco de dados
+
+# Pastas de uploads de usuários ou arquivos gerados em tempo de execução
+# Se seu aplicativo lida com uploads de imagens/arquivos.
+uploads/
+media/
+
+# Arquivos específicos do Gunicorn
+# Socket files (usados para comunicação entre Gunicorn e Nginx/Apache)
+*.sock
+*.pid    # Process ID files
+
+# Arquivos gerados por build/distribuição
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# Arquivos do gerenciador de pacotes pip
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Arquivos do editor/IDE (Visual Studio Code)
+.vscode/     # Configurações de workspace do VS Code
+# Você pode querer incluir settings.json ou launch.json se for genérico para o projeto
+# Mas geralmente o .vscode/ é ignorado para evitar poluir com configs pessoais.
+
+# Arquivos do sistema operacional (gerais)
+.DS_Store      # macOS
+.Trashes       # macOS
+ehthumbs.db    # Windows
+Thumbs.db      # Windows
+*.bak          # Arquivos de backup
+*.swp          # Swap files do Vim
+*~             # Arquivos de backup do Emacs
+.directory     # Linux desktop
+
+# Arquivos de documentação gerados (se houver)
+docs/_build/
+
+# Outros arquivos temporários
+*.tmp
+temp/

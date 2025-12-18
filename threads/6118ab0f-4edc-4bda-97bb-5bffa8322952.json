@@ -1,0 +1,34 @@
+[
+  {
+    "role": "user",
+    "content": "oi"
+  },
+  {
+    "role": "assistant",
+    "content": "Olá! Sou a CLARA, assistente virtual da Aceville Transportes. Como posso ajudar você hoje? 😊"
+  },
+  {
+    "role": "user",
+    "content": "cotação"
+  },
+  {
+    "role": "assistant",
+    "content": "Entendi! Pelo que percebi, você gostaria de fazer uma cotação de frete, correto? Posso seguir com isso? 📦"
+  },
+  {
+    "role": "user",
+    "content": "sim"
+  },
+  {
+    "role": "assistant",
+    "content": "Ótimo! Seu pedido será direcionado agora para nosso especialista em cotações. Em breve ele entrará em contato! ✅ {\"intencao\":\"cotacao\"}"
+  },
+  {
+    "role": "user",
+    "content": "Iniciar uma cotação. \n **Não esquecer do JSON no final da resposta.**"
+  },
+  {
+    "role": "assistant",
+    "content": "😊 Sou sua assistente de cotações de frete e estou pronta para te ajudar!\n\nPara a sua cotação, precisarei das seguintes informações, nesta ordem:\n\n1. CNPJ do remetente\n2. CNPJ do destinatário\n3. CEP do remetente\n4. CEP do destinatário\n5. Pagador do Frete (Remetente, Destinatário ou Outros)\n6. Valor da Nota Fiscal\n7. Quantidade de volumes\n8. Tipo de peso (quilos ou toneladas)\n9. Peso Bruto\n10. Tipo da mercadoria\n11. Dimensões de cada volume (comprimento, largura e altura)\n\nVocê pode me informar um dado por vez, ou se preferir, pode enviar um bloco com várias informações de uma só vez. Sinta-se à vontade para escolher o que for mais prático!\n\nEstou aguardando suas informações para começarmos! 😉\n\n```json\n{\n  \"cnpj_remetente\": \"\",\n  \"cnpj_destinatario\": \"\",\n  \"cep_remetente\": \"\",\n  \"cep_destinatario\": \"\",\n  \"pagador_frete\": \"\",\n  \"valor_nota_fiscal\": 0,\n  \"quantidade_volumes\": 0,\n  \"tipo_peso\": \"\",\n  \"peso_bruto\": 0,\n  \"tipo_mercadoria\": \"\",\n  \"volumes\": [],\n  \"status_cotacao\": \"INICIADA\"\n}\n```"
+  }
+]
